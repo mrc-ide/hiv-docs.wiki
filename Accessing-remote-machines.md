@@ -1,6 +1,6 @@
 We currently have set up several machines and virtual machines in the department which can be used 
 * Accessing DIDE network
-* Running tasks which require large amounts of RAM
+* Running tasks which require large amounts of RAM - note for any really big jobs you should use the cluster
 
 ## Servers
 
