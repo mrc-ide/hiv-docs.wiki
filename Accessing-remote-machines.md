@@ -6,8 +6,9 @@ We currently have set up several machines and virtual machines in the department
 
 | Machine | OS      | RAM | Usage  | Concurrent users |
 |---------|---------|-----|--------|------------------|
-|Pocatello|Ubuntu 18|64   |CLI only|Unlimited         |
-|Wendell|  Windows server 2019 (like Windows 10)|64|Desktop|2|
+|wpia-pocatello|Ubuntu 18|64   |CLI only|No limit     |
+|wpia-wendell|  Windows server 2019 (like Windows 10)|64|Desktop|2|
+|wpia-dide269|Mac OS X|?  |Desktop |No limit          |
 
 ## Accessing windows server
 
@@ -43,3 +44,7 @@ Host pocatello
 ```
 
 you can then ssh onto the machine via `ssh pocatello`.
+
+## Accessing Mac
+
+​​​​​​​For Mac OS X, Jeff's desktop in the office is available for remote desktop (vnc://<user>@wpia-dide269.dide.ic.ac.uk) or SSH (ssh <user>@wpia-dide269.dide.ic.ac.uk) connection. This is not integrated with the DIDE user account; contact Jeff to create a user account if needed.
