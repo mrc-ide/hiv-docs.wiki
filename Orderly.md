@@ -4,6 +4,7 @@ Page contains links to resources which will help using orderly and some specific
 
 * [Main orderly docs](https://www.vaccineimpact.org/orderly/) - this should be first port of call for package documentation and vignettes which cover getting started, using remotes, using bundles etc.
 * [Orderly motivation](https://www.youtube.com/watch?v=mSKGjkQ8yQI) - why use Orderly?
+* [Orderly Rstudio addins](https://github.com/vimc/orderly.rstudio)
 
 ## Orderly web
 The HIV group has multiple orderly web instances available at [www.hiv-orderly.dide.ic.ac.uk](www.hiv-orderly.dide.ic.ac.uk).
@@ -30,7 +31,4 @@ At the moment this process is quite manual, I want to add a better way to do thi
    * `./hiv-orderly-web/orderly_install fertility 'remotes::install_github("something")'​`
    * `./hiv-orderly-web/orderly_install threemc 'packageVersion("thing")'
 * or from your local machine run `ssh vagrant@wpia-hiv-orderly.dide.ic.ac.uk "./orderly_install <instance_name> 'install.packages(\"dplyr\")'"​` being careful with quotes
-
-
-
 
