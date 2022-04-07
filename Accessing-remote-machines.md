@@ -1,0 +1,45 @@
+We currently have set up several machines and virtual machines in the department which can be used 
+* Accessing DIDE network
+* Running tasks which require large amounts of RAM
+
+## Servers
+
+| Machine | OS      | RAM | Usage  | Concurrent users |
+|---------|---------|-----|--------|------------------|
+|Pocatello|Ubuntu 18|64   |CLI only|Unlimited         |
+|Wendell|  Windows server 2019 (like Windows 10)|64|Desktop|2|
+
+## Accessing windows server
+
+* Follow instructions https://mrcdata.dide.ic.ac.uk/wiki/index.php/Remote_access_to_DIDE
+* Use IC\<username> + imperial password for the gateway and DIDE\<username> + DIDE password for the desktop
+* If problems logging in ask Jeff or Rob to check that your user has been given access to the machine
+
+When using windows server please logout when finished as only limited number of people can use the machine at the same time.
+
+## Accessing linux server via ssh
+
+This needs to be run from a machine on the DIDE network or via the imperial ssh gateway, preferably your own DIDE workstation. See instructions on https://www.imperial.ac.uk/admin-services/ict/self-service/connect-communicate/remote-access/remotely-access-my-college-computer/ section "How to use ssh to access files on a Linux machine using Mac or Linux".
+
+Once you have access to the gateway or a DIDE machine these instructions can be followed.
+
+1. Generate an ssh key on the gateway or your DIDE machine
+   1. Open terminal (on mac, linux) or git bash (on windows)
+   1. Run `ssh-keygen` (if not installed see https://stackoverflow.com/questions/10146398/ssh-keygen-is-not-recognized-as-an-internal-or-external-command)
+   1. Leave first prompt empty, set a password when prompted
+   1. ssh public key should be generated at /C/Users/YourUserName/.ssh/id_rsa.pub (note you should never share your private key - only the public key)
+1. Send Rob the public ssh key to be added to the server and ask him to setup a user account for you
+1. Unlock ssh key using `ssh-add -t 8h` and enter your ssh password when prompted (can alternatively do a longer/shorter time period)
+1. ssh onto the machine using `ssh <user>@<machine>.dide.ic.ac.uk` e.g. `ssh rob@wpia-pocatello.dide.ic.ac.uk`
+1. On first login you will be prompted to accept the ECDSA fingerprint and add the machine to the list of known hosts
+
+### Using ssh config
+You can also make this a bit quicker by adding an ssh config. This is a file that exists at `/C/Users/YourUserName/.ssh/config` - you can create it if it doesn't exist. Add lines like
+
+```
+Host pocatello
+  HostName wpia-pocatello.dide.ic.ac.uk
+  User rob
+```
+
+you can then ssh onto the machine via `ssh pocatello`.
