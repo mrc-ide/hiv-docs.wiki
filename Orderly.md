@@ -15,7 +15,7 @@ To save time you can put these in an `orderly_envir.yml` file in the root of you
 SHAREPOINT_USERNAME: rashton@ic.ac.uk
 SHAREPOINT_PASS: <your app password>
 ```
-these will be read into your orderly environment and so will be used first for pushing/pulling from the remote. Make sure to add `orderly_envir.yml` to your `.gitiginore` file to avoid pushing the app password to git. This should be considered as secure as your password. If you accidentally do push it, you can invalidate the token via the app password page linked above.
+these will be read into your orderly environment and so will be used first for pushing/pulling from the remote. You will need to restart your R session after creating the `orderly_envir.yml` file to make the username and pass available. Make sure to add `orderly_envir.yml` to your `.gitiginore` file to avoid pushing the app password to git. This should be considered as secure as your password. If you accidentally do push it, you can invalidate the token via the app password page linked above.
 
 See [orderly.sharepoint](https://github.com/vimc/orderly.sharepoint) for details of orderly configuration.
 
