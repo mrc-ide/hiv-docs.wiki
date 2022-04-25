@@ -6,7 +6,20 @@ Page contains links to resources which will help using orderly and some specific
 * [Orderly motivation](https://www.youtube.com/watch?v=mSKGjkQ8yQI) - why use Orderly?
 * [Orderly Rstudio addins](https://github.com/vimc/orderly.rstudio)
 
-## Orderly web
+## Orderly sharepoint remote
+
+You can set orderly up with a remote archive using sharepoint. This uses [spud](https://github.com/reside-ic/spud) to interact programmatically with sharepoint. To authenticate you will need to generate an app password and use this when prompted for your password. Generate an app password here [https://account.activedirectory.windowsazure.com/AppPasswords.aspx](https://account.activedirectory.windowsazure.com/AppPasswords.aspx). Your username is the `<account_name>@ic.ac.uk` form of your imperial email address. 
+
+To save time you can put these in an `orderly_envir.yml` file in the root of your orderly directory (the same directory with the orderly_config.yml). Which is a list of key value pairs like 
+```
+SHAREPOINT_USERNAME: rashton@ic.ac.uk
+SHAREPOINT_PASS: <your app password>
+```
+these will be read into your orderly environment and so will be used first for pushing/pulling from the remote. Make sure to add `orderly_envir.yml` to your `.gitiginore` file to avoid pushing the app password to git. This should be considered as secure as your password. If you accidentally do push it, you can invalidate the token via the app password page linked above.
+
+See [orderly.sharepoint](https://github.com/vimc/orderly.sharepoint) for details of orderly configuration.
+
+## Orderly web remote
 The HIV group has multiple orderly web instances available at [www.hiv-orderly.dide.ic.ac.uk](www.hiv-orderly.dide.ic.ac.uk).
 
 ### To request a new Orderly Web instance
