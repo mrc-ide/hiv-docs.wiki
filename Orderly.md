@@ -10,7 +10,7 @@ Page contains links to resources which will help using orderly and some specific
 
 You can set orderly up with a remote archive using sharepoint. This uses [spud](https://github.com/reside-ic/spud) to interact programmatically with sharepoint. To authenticate you will need to generate an app password and use this when prompted for your password. Generate an app password here [https://account.activedirectory.windowsazure.com/AppPasswords.aspx](https://account.activedirectory.windowsazure.com/AppPasswords.aspx). Your username is the `<account_name>@ic.ac.uk` form of your imperial email address. 
 
-To save time you can put these in an `.Renviron` file either in the root of your project or at user level. See [SO post](https://stackoverflow.com/questions/40788645/how-to-create-renviron-file) for info about creating this file. Which is a list of key value pairs like 
+To save time you can put these in an `.Renviron` file either in the root of your project or at user level. You can use `usethis::edit_r_environ()` to edit your `.Renviron` file. See [SO post](https://stackoverflow.com/questions/40788645/how-to-create-renviron-file) for info about creating this file. Which is a list of key value pairs like 
 ```
 SHAREPOINT_USERNAME=rashton@ic.ac.uk
 SHAREPOINT_PASS=<your app password>
