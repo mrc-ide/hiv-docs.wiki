@@ -29,6 +29,9 @@ The HIV group has multiple orderly web instances available at [www.hiv-orderly.d
 * [Generate an ssh key pair](https://docs.oracle.com/en/cloud/cloud-at-customer/occ-get-started/generate-ssh-key-pair.html) (or use an existing one) and send the public key to Rob, you will need the ssh key to install packages on the server
 * Send all these to Rob and he can set it up for you
 
+### Setup
+See [orderly remotes vignette](https://www.vaccineimpact.org/orderly/articles/remote.html)
+
 ### Pull dependency from another instance
 The process is manual, we will add a better way to do it through orderly at some point. For now
 
