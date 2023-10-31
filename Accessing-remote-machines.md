@@ -20,11 +20,11 @@ When using windows server please logout when finished as only limited number of 
 
 ## Accessing linux server via ssh
 
-This needs to be run from a machine on the DIDE network or via the imperial ssh gateway, preferably your own DIDE workstation. See instructions on https://www.imperial.ac.uk/admin-services/ict/self-service/connect-communicate/remote-access/remotely-access-my-college-computer/ section "How to use ssh to access files on a Linux machine using Mac or Linux".
+This needs to be run from a machine on the DIDE network. This can be a machine in the department or your laptop with Zscaler running. See instructions on https://mrcdata.dide.ic.ac.uk/wiki/index.php/Remote_access_to_DIDE/ for how to get remote access to DIDE.
 
-Once you have access to the gateway or a DIDE machine these instructions can be followed.
+Once you have access to the DIDE network these instructions can be followed.
 
-1. Generate an ssh key on the gateway or your DIDE machine
+1. (If you do not have one) generate an ssh key on the gateway or your DIDE machine
    1. Open terminal (on mac, linux) or git bash (on windows)
    1. Run `ssh-keygen` (if not installed see https://stackoverflow.com/questions/10146398/ssh-keygen-is-not-recognized-as-an-internal-or-external-command)
    1. Leave first prompt empty, set a password when prompted
