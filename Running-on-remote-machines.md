@@ -125,6 +125,6 @@ Some useful commands
 
 ### Running R
 
-`R` - start an R terminal
-`Rscript -e "print(\"thing\")"` - run arbitrary snippet of R code
-`Rscript path/to/file.R` - run an R file
+* `R` - start an R terminal
+* `Rscript -e "print(\"thing\")"` - run arbitrary snippet of R code
+* `Rscript path/to/file.R` - run an R file
