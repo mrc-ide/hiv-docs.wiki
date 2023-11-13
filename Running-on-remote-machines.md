@@ -18,7 +18,7 @@ If you are on a linux machine with just a terminal then the easiest way is to us
 You can use this to pull and push data to sharepoint from R. To authenticate you need to generate an app password
 1. Go to [Microsoft security info page](https://account.activedirectory.windowsazure.com/Proofup.aspx)
 1. Click to "Add sign-in method"
-1. In the method select "App password"
+1. In the method select "App password". Note if this method does not show for you, you need to request access to create it from Chris de la Force
 1. Enter a name for it e.g. "pocatello"
 1. Copy the password and store it somewhere safe. Preferably a password manager
 
