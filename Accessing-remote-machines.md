@@ -12,7 +12,7 @@ We currently have set up several machines and virtual machines in the department
 
 ## Accessing windows server
 
-* Follow instructions https://mrcdata.dide.ic.ac.uk/wiki/index.php/Remote_access_to_DIDE
+* You'll need to setup zscaler, to do so follow instructions https://mrcdata.dide.ic.ac.uk/wiki/index.php/Remote_access_to_DIDE
 * Use IC\<username> + imperial password for the gateway and DIDE\<username> + DIDE password for the desktop
 * If problems logging in ask Jeff or Rob to check that your user has been given access to the machine
 
