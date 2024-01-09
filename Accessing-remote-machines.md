@@ -13,7 +13,7 @@ We currently have set up several machines and virtual machines in the department
 ## Accessing windows server
 
 * Tell Rob your DIDE username, he will add you onto the machine. Note this is not your Imperial username.
-* You'll need to setup zscaler, to connect to a remote desktop https://mrcdata.dide.ic.ac.uk/wiki/index.php/Remote_access_to_DIDE
+* You'll need to [setup zscaler to connect to remote desktop](https://mrcdata.dide.ic.ac.uk/wiki/index.php/Remote_access_to_DIDE#Remote_Access_to_your_Windows_DIDE_Desktop_via_ZScaler)
 * Use IC\<username> + imperial password for the gateway and DIDE\<username> + DIDE password for the desktop
 
 When using windows server please logout when finished as only limited number of people can use the machine at the same time.
