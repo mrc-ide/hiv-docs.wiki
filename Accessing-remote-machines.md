@@ -12,7 +12,7 @@ We currently have set up several machines and virtual machines in the department
 
 ## Accessing windows server
 
-* Tell Rob your DIDE username, he will add you onto the machine. Your DIDE username is usually the same as the username you use to login to teams, email or onto the library computers. It's possible it is different though, so let me know if that doesn't work. For example mine is rashton, Rachel's is rte16, Oli's is os210.
+* Tell Mantra your DIDE username, he will add you onto the machine. Your DIDE username is usually the same as the username you use to login to teams, email or onto the library computers. It's possible it is different though, so let me know if that doesn't work. For example mine is mkusumga, Rachel's is rte16, Oli's is os210.
 * You'll need to [setup zscaler to connect to remote desktop](https://mrcdata.dide.ic.ac.uk/wiki/index.php/Remote_access_to_DIDE#Remote_Access_to_your_Windows_DIDE_Desktop_via_ZScaler)
 * Use IC\<username> + imperial password for the gateway and DIDE\<username> + DIDE password for the desktop
 
@@ -24,14 +24,14 @@ This needs to be run from a machine on the DIDE network. This can be a machine i
 
 Once you have access to the DIDE network these instructions can be followed.
 
-1. (If you do not have one) generate an ssh key on the gateway or your DIDE machine
+1. (If you do not have one already) generate an ssh key on the gateway or your machine
    1. Open terminal (on mac, linux) or git bash (on windows)
    1. Run `ssh-keygen` (if not installed see https://stackoverflow.com/questions/10146398/ssh-keygen-is-not-recognized-as-an-internal-or-external-command)
    1. Leave first prompt empty, set a password when prompted
    1. ssh public key should be generated at /C/Users/YourUserName/.ssh/id_rsa.pub (note you should never share your private key - only the public key)
-1. Send Rob the public ssh key to be added to the server and ask him to setup a user account for you
+1. Send Mantra the public ssh key to be added to the server and ask him to setup a user account for you
 1. Unlock ssh key using `ssh-add -t 8h` and enter your ssh password when prompted (can alternatively do a longer/shorter time period)
-1. ssh onto the machine using `ssh <user>@<machine>.dide.ic.ac.uk` e.g. `ssh rob@wpia-pocatello.dide.ic.ac.uk`
+1. ssh onto the machine using `ssh <user>@<machine>.dide.ic.ac.uk` e.g. `ssh mantra@wpia-pocatello.dide.ic.ac.uk`
 1. On first login you will be prompted to accept the ECDSA fingerprint and add the machine to the list of known hosts
 
 ### Using ssh config
@@ -40,7 +40,7 @@ You can also make this a bit quicker by adding an ssh config. This is a file tha
 ```
 Host pocatello
   HostName wpia-pocatello.dide.ic.ac.uk
-  User rob
+  User mantra
 ```
 
 you can then ssh onto the machine via `ssh pocatello`.
