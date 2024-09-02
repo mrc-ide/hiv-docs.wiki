@@ -7,14 +7,13 @@ We currently have set up several machines and virtual machines in the department
 | Machine | OS      | RAM | Usage  | Concurrent users |
 |---------|---------|-----|--------|------------------|
 |wpia-pocatello|Ubuntu 18|64   |CLI only|No limit     |
-|wpia-wendell|  Windows server 2019 (like Windows 10)|64|Desktop|2|
+|wpia-wendell|Windows server 2019 (like Windows 10)|64|Desktop|2|
 |wpia-dide269|Mac OS X|?  |Desktop |No limit          |
 
 ## Accessing windows server
 
 * Tell Mantra your DIDE username, he will add you onto the machine. Your DIDE username is usually the same as the username you use to login to teams, email or onto the library computers. It's possible it is different though, so let me know if that doesn't work. For example mine is mkusumga, Rachel's is rte16, Oli's is os210.
-* You'll need to [setup zscaler to connect to remote desktop](https://mrcdata.dide.ic.ac.uk/wiki/index.php/Remote_access_to_DIDE#Remote_Access_to_your_Windows_DIDE_Desktop_via_ZScaler)
-* Use IC\<username> + imperial password for the gateway and DIDE\<username> + DIDE password for the desktop
+* Follow the instructions here to [setup zscaler to connect to remote desktop](https://mrcdata.dide.ic.ac.uk/wiki/index.php/Remote_access_to_DIDE#Remote_Access_to_your_Windows_DIDE_Desktop_via_ZScaler). Use the name of the windows machine from the table above with the dide domain e.g. `wpia-wendell.dide.ic.ac.uk`.
 
 When using windows server please logout when finished as only limited number of people can use the machine at the same time.
 
