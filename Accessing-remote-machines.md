@@ -13,7 +13,7 @@ We currently have set up several machines and virtual machines in the department
 ## Accessing windows server
 
 * Tell Mantra your DIDE username, he will add you onto the machine. Your DIDE username is usually the same as the username you use to login to teams, email or onto the library computers. It's possible it is different though, so let me know if that doesn't work. For example mine is mkusumga, Rachel's is rte16, Oli's is os210.
-* Follow the instructions here to [setup zscaler to connect to remote desktop](https://mrcdata.dide.ic.ac.uk/wiki/index.php/Remote_access_to_DIDE#Remote_Access_to_your_Windows_DIDE_Desktop_via_ZScaler). Use the name of the machine qualified with the DIDE domain e.g. `wpia-wendell.dide.ic.ac.uk`.
+* Follow the instructions here to [connect to remote desktop via ZScaler](https://mrcdata.dide.ic.ac.uk/wiki/index.php/Remote_access_to_DIDE#Remote_Access_to_your_Windows_DIDE_Desktop_via_ZScaler). Use the name of the machine qualified with the DIDE domain e.g. `wpia-wendell.dide.ic.ac.uk`.
 
 When using windows server please logout when finished as only limited number of people can use the machine at the same time.
 
